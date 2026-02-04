@@ -67,7 +67,7 @@ Equivalent to: cmd1 << LIMITER | cmd2 >> file2
 
 ## Resources
 ### References
-* **Man7.org - Pipe** - Manual for creating pipes. https://man7.org/linux/man-pages/man2/pipe.2.html
-* **Man7.org - Fork** - Manual for creating child processes. https://man7.org/linux/man-pages/man2/fork.2.html
-* **Man7.org - Dup2** - Manual for duplicating file descriptors. https://man7.org/linux/man-pages/man2/dup.2.html
-* **Man7.org - Execve** - Manual for executing programs. https://man7.org/linux/man-pages/man2/execve.2.html
+* **[Man7.org - Pipe](https://man7.org/linux/man-pages/man2/pipe.2.html)** - Manual for creating pipes.
+* **[Man7.org - Fork](https://man7.org/linux/man-pages/man2/fork.2.html)** - Manual for creating child processes.
+* **[Man7.org - Dup2](https://man7.org/linux/man-pages/man2/dup.2.html)** - Manual for duplicating file descriptors.
+* **[Man7.org - Execve](https://man7.org/linux/man-pages/man2/execve.2.html)** - Manual for executing programs.
